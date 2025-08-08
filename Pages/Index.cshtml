@@ -1,0 +1,198 @@
+﻿@page
+@model MasrafTakipSistemi.Pages.IndexModel
+@{
+    ViewData["Title"] = "Masraf Takip Sistemi - Dashboard";
+}
+
+<!-- Hero Section -->
+<div class="hero-section">
+    <div class="container-fluid">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+                <div class="hero-content">
+                    <h1 class="hero-title text-white">
+                        <i class="fas fa-chart-pie text-white"></i>
+                        Hoş Geldiniz, <span class="text-white fw-bold">@Model.KullaniciAdi</span>!
+                    </h1>
+                    <p class="hero-subtitle text-white">Finansal hedeflerinize ulaşmak için gelir ve giderlerinizi akıllıca yönetin. Masraf takip sisteminizle bütçenizi kontrol altında tutun ve tasarruf hedeflerinize ulaşın.</p>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="hero-stats">
+                    <div class="stat-card stat-card-primary">
+                        <div class="stat-icon">
+                            <i class="fas fa-wallet"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>@Model.NetDurum.ToString("C")</h3>
+                            <p>Net Durum</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Özet Kartları -->
+<div class="container-fluid mt-4">
+    <div class="row">
+        <div class="col-xl-3 col-lg-6 col-md-6 mb-4">
+            <div class="stat-card stat-card-success">
+                <div class="stat-icon">
+                    <i class="fas fa-arrow-up"></i>
+                </div>
+                <div class="stat-content">
+                    <h3>@Model.ToplamGelir.ToString("C")</h3>
+                    <p>Toplam Gelir</p>
+                    <div class="stat-progress">
+                        <div class="progress">
+                            <div class="progress-bar bg-success" style="width: @(Model.ToplamGelir > 0 ? Math.Min(100, (Model.ToplamGelir / (Model.ToplamGelir + Model.ToplamGider)) * 100) : 0)%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-lg-6 col-md-6 mb-4">
+            <div class="stat-card stat-card-danger">
+                <div class="stat-icon">
+                    <i class="fas fa-arrow-down"></i>
+                </div>
+                <div class="stat-content">
+                    <h3>@Model.ToplamGider.ToString("C")</h3>
+                    <p>Toplam Gider</p>
+                    <div class="stat-progress">
+                        <div class="progress">
+                            <div class="progress-bar bg-danger" style="width: @(Model.ToplamGider > 0 ? Math.Min(100, (Model.ToplamGider / (Model.ToplamGelir + Model.ToplamGider)) * 100) : 0)%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-lg-6 col-md-6 mb-4">
+            <div class="stat-card stat-card-info">
+                <div class="stat-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <div class="stat-content">
+                    <h3>@Model.NetDurum.ToString("C")</h3>
+                    <p>Net Durum</p>
+                    <div class="stat-trend @(Model.NetDurum >= 0 ? "trend-up" : "trend-down")">
+                        <i class="fas @(Model.NetDurum >= 0 ? "fa-arrow-up" : "fa-arrow-down")"></i>
+                        <span>@Math.Abs(Model.NetDurum).ToString("C")</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-lg-6 col-md-6 mb-4">
+            <div class="stat-card stat-card-warning">
+                <div class="stat-icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <div class="stat-content">
+                    <h3>@Model.BuAyIslemSayisi</h3>
+                    <p>Bu Ay İşlem</p>
+                    <div class="stat-badge">
+                        <span class="badge bg-warning">Aktif</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Hızlı İşlemler -->
+<div class="container-fluid mt-4">
+    <div class="row">
+        <div class="col-lg-6 mb-4">
+            <div class="action-card">
+                <div class="action-header">
+                    <h5><i class="fas fa-bolt"></i> Hızlı İşlemler</h5>
+                </div>
+                <div class="action-body">
+                    <div class="action-buttons">
+                        <a href="/GelirEkle" class="action-btn action-btn-success">
+                            <div class="action-icon">
+                                <i class="fas fa-plus"></i>
+                            </div>
+                            <div class="action-text">
+                                <h6>Gelir Ekle</h6>
+                                <p>Yeni gelir kaydı oluştur</p>
+                            </div>
+                        </a>
+                        <a href="/GiderEkle" class="action-btn action-btn-danger">
+                            <div class="action-icon">
+                                <i class="fas fa-minus"></i>
+                            </div>
+                            <div class="action-text">
+                                <h6>Gider Ekle</h6>
+                                <p>Yeni gider kaydı oluştur</p>
+                            </div>
+                        </a>
+                        <a href="/Islemler" class="action-btn action-btn-info">
+                            <div class="action-icon">
+                                <i class="fas fa-list"></i>
+                            </div>
+                            <div class="action-text">
+                                <h6>İşlemleri Görüntüle</h6>
+                                <p>Tüm gelir ve giderleri listele</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Son İşlemler -->
+        <div class="col-lg-6 mb-4">
+            <div class="table-card">
+                <div class="table-header">
+                    <h5><i class="fas fa-clock"></i> Son İşlemler</h5>
+                    <a href="/Islemler" class="btn btn-sm btn-outline-light">Tümünü Gör</a>
+                </div>
+                <div class="table-body">
+                    <div class="table-responsive">
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th>Tarih</th>
+                                    <th>Açıklama</th>
+                                    <th>Tutar</th>
+                                    <th>Tür</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var islem in Model.SonIslemler.Take(5))
+                                {
+                                    <tr>
+                                        <td>
+                                            <div class="date-info">
+                                                <div class="date-day">@islem.Tarih.Day</div>
+                                                <div class="date-month">@islem.Tarih.ToString("MMM")</div>
+                                            </div>
+                                        </td>
+                                        <td>@islem.Aciklama</td>
+                                        <td>
+                                            <span class="amount @(islem.Tur == "Gelir" ? "amount-positive" : "amount-negative")">
+                                                @(islem.Tur == "Gelir" ? "+" : "-")@islem.Tutar.ToString("C")
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <span class="status-badge @(islem.Tur == "Gelir" ? "status-success" : "status-danger")">
+                                                <span class="status-dot @(islem.Tur == "Gelir" ? "status-dot-success" : "status-dot-danger")"></span>
+                                                @islem.Tur
+                                            </span>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

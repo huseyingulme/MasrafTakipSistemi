@@ -1,0 +1,141 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\husey\\Desktop\\MasrafTakipSistemi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BBABC0EA-A3C9-4A06-B703-8353A94776DC}|MasrafTakipSistemi.csproj|c:\\users\\husey\\desktop\\masraftakipsistemi\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBABC0EA-A3C9-4A06-B703-8353A94776DC}|MasrafTakipSistemi.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBABC0EA-A3C9-4A06-B703-8353A94776DC}|MasrafTakipSistemi.csproj|c:\\users\\husey\\desktop\\masraftakipsistemi\\pages\\sifredegistir.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBABC0EA-A3C9-4A06-B703-8353A94776DC}|MasrafTakipSistemi.csproj|solutionrelative:pages\\sifredegistir.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBABC0EA-A3C9-4A06-B703-8353A94776DC}|MasrafTakipSistemi.csproj|c:\\users\\husey\\desktop\\masraftakipsistemi\\pages\\sifredegistir.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBABC0EA-A3C9-4A06-B703-8353A94776DC}|MasrafTakipSistemi.csproj|solutionrelative:pages\\sifredegistir.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBABC0EA-A3C9-4A06-B703-8353A94776DC}|MasrafTakipSistemi.csproj|c:\\users\\husey\\desktop\\masraftakipsistemi\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBABC0EA-A3C9-4A06-B703-8353A94776DC}|MasrafTakipSistemi.csproj|solutionrelative:pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBABC0EA-A3C9-4A06-B703-8353A94776DC}|MasrafTakipSistemi.csproj|c:\\users\\husey\\desktop\\masraftakipsistemi\\pages\\cikis.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BBABC0EA-A3C9-4A06-B703-8353A94776DC}|MasrafTakipSistemi.csproj|solutionrelative:pages\\cikis.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBABC0EA-A3C9-4A06-B703-8353A94776DC}|MasrafTakipSistemi.csproj|c:\\users\\husey\\desktop\\masraftakipsistemi\\pages\\cikis.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBABC0EA-A3C9-4A06-B703-8353A94776DC}|MasrafTakipSistemi.csproj|solutionrelative:pages\\cikis.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 125,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SifreDegistir.cshtml",
+              "DocumentMoniker": "C:\\Users\\husey\\Desktop\\MasrafTakipSistemi\\Pages\\SifreDegistir.cshtml",
+              "RelativeDocumentMoniker": "Pages\\SifreDegistir.cshtml",
+              "ToolTip": "C:\\Users\\husey\\Desktop\\MasrafTakipSistemi\\Pages\\SifreDegistir.cshtml",
+              "RelativeToolTip": "Pages\\SifreDegistir.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T09:12:11.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SifreDegistir.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\husey\\Desktop\\MasrafTakipSistemi\\Pages\\SifreDegistir.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\SifreDegistir.cshtml.cs",
+              "ToolTip": "C:\\Users\\husey\\Desktop\\MasrafTakipSistemi\\Pages\\SifreDegistir.cshtml.cs",
+              "RelativeToolTip": "Pages\\SifreDegistir.cshtml.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAQwHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T09:12:05.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\husey\\Desktop\\MasrafTakipSistemi\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\husey\\Desktop\\MasrafTakipSistemi\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAIwMYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T08:31:41.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\husey\\Desktop\\MasrafTakipSistemi\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\husey\\Desktop\\MasrafTakipSistemi\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAQwI0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T08:31:39.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cikis.cshtml",
+              "DocumentMoniker": "C:\\Users\\husey\\Desktop\\MasrafTakipSistemi\\Pages\\Cikis.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Cikis.cshtml",
+              "ToolTip": "C:\\Users\\husey\\Desktop\\MasrafTakipSistemi\\Pages\\Cikis.cshtml",
+              "RelativeToolTip": "Pages\\Cikis.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T08:31:31.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cikis.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\husey\\Desktop\\MasrafTakipSistemi\\Pages\\Cikis.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Cikis.cshtml.cs",
+              "ToolTip": "C:\\Users\\husey\\Desktop\\MasrafTakipSistemi\\Pages\\Cikis.cshtml.cs",
+              "RelativeToolTip": "Pages\\Cikis.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T08:31:25.984Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
